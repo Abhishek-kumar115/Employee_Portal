@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/employeeportal/clientlibs"/>
+    <filter root="/apps/employeeportal/components"/>
+    <filter root="/apps/employeeportal/i18n"/>
+</workspaceFilter>

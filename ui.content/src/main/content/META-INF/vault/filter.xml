@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/employeeportal" mode="merge"/>
+    <filter root="/content/employeeportal" mode="merge"/>
+    <filter root="/content/dam/employeeportal" mode="merge">
+        <exclude pattern="/content/dam/employeeportal(/.*)?"/>
+        <include pattern="/content/dam/employeeportal/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/employeeportal/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/employeeportal" mode="merge"/>
+</workspaceFilter>
